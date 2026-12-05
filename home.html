@@ -29,6 +29,7 @@
             right: 20px;
             display: flex;
             gap: 12px;
+            color: #fff;
         }
         .card {
             padding: 10px 18px;
@@ -104,6 +105,23 @@
             background-color: #05631c;
             color: #fff;
             transition: background 0.2s;
+        }
+        button:hover {
+            background-color: #044b16;
+        }
+        select {
+            width: 100%;
+            padding: 6px;
+            font-size: 1rem;
+            border: 1px solid #333;
+            background: #fffafa;
+            border-radius: 4px;
+        }
+        .card_quiz {
+            color: #fff;
+        }
+        .card_feedback {
+            color: #fff;
         }
     </style>
 </head>
@@ -184,5 +202,53 @@
             
         </table>
     </div>
+    <script>
+        const subjects = [
+            { name: "Generation Genius Math", link: "math.html"},
+            { name: "98th Percentile English", link: "emglish.html"},
+            { name: "Generation Genius Science", link: "science.html"},
+            { name: "Book Club", link: ""},
+            { name: "Wondering Wall", link: ""}
+        ];
+        function enableEdit() {
+            const table = document.getElementById('timetable');
+            for (let r = 1; r < table.rows.length; r++) {
+                const row = table.rows[r];
+            for (let c = 1; c < row.cells.length; c++) {
+                const cell = row.cells[c];
+                if (cell.colSpan > 1) continue;
+                const text = cell.innerText.trim();
+                const select = document.createElement('select');
+                subjects.forEach(sub => {
+                    const opt = document.createElement('option');
+                    opt.value = sub.name;
+                    opt.textContent = sub.name;
+                    if (sub.name === text) opt.selected = true;
+                    select.appendChild(opt);
+                });
+                cell.innerHTML = '';
+                cell.appendChild(select);
+            }
+        }
+    }
+        function saveChanges() {
+            const table = document.getElementById('timetable');
+            for (let r = 1; r < table.rows.length; r++) {
+                const row = table.rows[r];
+                for (let c = 1; c < row.cells.length; c++) {
+                const cell = row.cells[c];
+                if (cell.colSpan > 1) continue;
+                const select = cell.querySelector('select');
+                if (select) {
+                    const val = select.value;
+                    const subj = subjects.find(s => s.name === val);
+                    cell.innerHTML = subj.link
+                    ? `<a href="${subj.link}">${subj.name}</a>`
+                    : subj.name;
+                }
+            }
+        }
+    }
+    </script>
 </body>
 </html>
