@@ -6,7 +6,39 @@
     <title>Math Portal</title>
     <link rel="stylesheet" href="style.css">
     <style>
-
+        .header { background-color: #096c6c; color: #fff; }
+        footer { background-color: #019196; color: #fff; padding: 10px;}
+        .multiplication-section {
+            margin: 40px auto;
+            text-align: center;
+            width: 90%;
+        }
+        table {
+            margin: 20px auto;
+            border-collapse: collapse;
+            width: 70%;
+            font-family: Arial, sans-serif;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        }
+        th {
+            background-color: #74b9ff;
+            color: #fff;
+            padding: 10px;
+        }
+        td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+            background-color: #fef9e7;
+            font-weight: bold;
+        }
+        td:nth-child {
+            background-color: #f0f8ff;
+        }
+        td:hover {
+            background-color: #e30b5d;
+            cursor: pointer;
+        }
     </style>
 </head>
 <body>
@@ -32,6 +64,42 @@
                 <li>Perimeter and Area</li>
             </ol>
         </div>
-    </div>
+        <div class="multiplication-section">
+            <h2>Multiplication Table (1 to 10)</h2>
+            <table>
+                <tr>
+                    <th>x</th>
+                    <th>1</th>
+                    <th>2</th>
+                    <th>3</th>
+                    <th>4</th>
+                    <th>5</th>
+                    <th>6</th>
+                    <th>7</th>
+                    <th>8</th>
+                    <th>9</th>
+                    <th>10</th>
+                </tr>
+                <tr>
+                    <th>1</th>
+                    <td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td>
+                    <td>2</td><td>4</td><td>6</td><td>8</td><td>10</td><td>12</td><td>14</td><td>16</td><td>18</td><td>20</td>
+                    <td>3</td><td>6</td><td>9</td><td>12</td><td>15</td><td>18</td><td>21</td><td>24</td><td>27</td><td>30</td>
+                    <td>4</td><td>8</td><td>12</td><td>16</td><td>20</td><td>24</td><td>28</td><td>32</td><td>36</td><td>40</td>
+                    <td>5</td><td>10</td><td>15</td><td>20</td><td>25</td><td>30</td><td>35</td><td>40</td><td>45</td><td>50</td>
+                    <td>6</td><td>12</td><td>18</td><td>24</td><td>30</td><td>36</td><td>42</td><td>48</td><td>54</td><td>60</td>
+                    <td>7</td><td>14</td><td>21</td><td>28</td><td>35</td><td>42</td><td>49</td><td>56</td><td>63</td><td>70</td>
+                    <td>8</td><td>16</td><td>24</td><td>32</td><td>40</td><td>48</td><td>56</td><td>64</td><td>72</td><td>80</td>
+                    <td>9</td><td>18</td><td>27</td><td>36</td><td>45</td><td>54</td><td>63</td><td>72</td><td>81</td><td>90</td>
+                    <td>10</td><td>20</td><td>30</td><td>40</td><td>50</td><td>60</td><td>70</td><td>80</td><td>90</td><td>100</td>
+                </tr>
+            </table>
+        </div>
+        <div class="video-section" style="text-align: center;">
+            <h2>Watch and Learn:</h2>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/piIcRV2dx7E?si=s3A7d8-HBzWcytEZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"allowfullscreen></iframe>
+        </div>
+        </div>
+        <footer>Happy Learning - Math Rocks!</footer>
 </body>
 </html>
