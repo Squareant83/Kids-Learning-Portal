@@ -6,7 +6,7 @@
     <title>Quiz</title>
     <link rel="stylesheet" href="style.css">
     <style>
-        .header { background-color: #e0115f; color: #fff; }
+        .header { background-color: #e0115f; color: #fff; text-align: center;}
         footer { background-color: #50c878; color: #fff; padding: 10px; }
         .content { text-align: left; padding: 20px; max-width: 800px; margin: auto; }
         form p { margin-bottom: 15px; }
@@ -18,63 +18,84 @@
     </div>
     <div class="content">
         <form id="quizForm">
-            <!-- Question 1: Simple Addition -->
             <p><strong>1. What is 15 + 28?</strong><br>
                 <input type="radio" name="q1" value="a"> 33<br>
                 <input type="radio" name="q1" value="b"> 43<br>
                 <input type="radio" name="q1" value="c"> 45<br>
             </p>
-            <!-- Question 2: Understanding Fractions -->
              <p><strong>2. What is the fraction for half?</strong><br>
-                <input type="radio" name="q1" value="a"> 1/2<br>
-                <input type="radio" name="q1" value="b"> 1/3<br>
-                <input type="radio" name="q1" value="c"> 8/9<br>
+                <input type="radio" name="q2" value="a"> 1/2<br>
+                <input type="radio" name="q2" value="b"> 1/3<br>
+                <input type="radio" name="q2" value="c"> 8/9<br>
             </p>
             <p><strong>3. How many sides does a triangle have?</strong><br>
-                <input type="radio" name="q1" value="a"> 67<br>
-                <input type="radio" name="q1" value="b"> 3<br>
-                <input type="radio" name="q1" value="c"> 89<br>
+                <input type="radio" name="q3" value="a"> 67<br>
+                <input type="radio" name="q3" value="b"> 3<br>
+                <input type="radio" name="q3" value="c"> 89<br>
             </p>
             <p><strong>4. What is a noun?</strong><br>
-                <input type="radio" name="q1" value="a"> A person, place, or thing<br>
-                <input type="radio" name="q1" value="b"> A synonym for garbage<br>
-                <input type="radio" name="q1" value="c"> A mile<br>
+                <input type="radio" name="q4" value="a"> A person, place, or thing<br>
+                <input type="radio" name="q4" value="b"> A synonym for garbage<br>
+                <input type="radio" name="q4" value="c"> A mile<br>
             </p>
             <p><strong>5. Choose the correct verb.</strong><br>
-                <input type="radio" name="q1" value="a"> apple<br>
-                <input type="radio" name="q1" value="b"> play<br>
-                <input type="radio" name="q1" value="c"> fat<br>
+                <input type="radio" name="q5" value="a"> apple<br>
+                <input type="radio" name="q5" value="b"> play<br>
+                <input type="radio" name="q5" value="c"> fat<br>
             </p>
             <p><strong>6. What is an example of an Exclamatory Sentence?</strong><br>
-                <input type="radio" name="q1" value="a"> "Wow! That's amazing!"<br>
-                <input type="radio" name="q1" value="b"> "Wow! You are so talented!"<br>
-                <input type="radio" name="q1" value="c"> "Great! You are one of my best students!"<br>
-                <input type="radio" name="q1" value="d"> All the above<br>
+                <input type="radio" name="q6" value="a"> "Wow! That's amazing!"<br>
+                <input type="radio" name="q6" value="b"> "Wow! You are so talented!"<br>
+                <input type="radio" name="q6" value="c"> "Great! You are one of my best students!"<br>
+                <input type="radio" name="q6" value="d"> All the above<br>
             </p>
-            <p><strong>7. What part of a plant makes food?.</strong><br>
-                <input type="radio" name="q1" value="a"> leaf<br>
-                <input type="radio" name="q1" value="b"> stem<br>
-                <input type="radio" name="q1" value="c"> roots<br>
+            <p><strong>7. What part of a plant makes food?</strong><br>
+                <input type="radio" name="q7" value="a"> leaf<br>
+                <input type="radio" name="q7" value="b"> stem<br>
+                <input type="radio" name="q7" value="c"> roots<br>
             </p>
             <p><strong>8. What temperature does water boil at?</strong><br>
-                <input type="radio" name="q1" value="a"> 0°C<br>
-                <input type="radio" name="q1" value="b"> 50°C<br>
-                <input type="radio" name="q1" value="c"> 100°C<br>
+                <input type="radio" name="q8" value="a"> 0°C<br>
+                <input type="radio" name="q8" value="b"> 50°C<br>
+                <input type="radio" name="q8" value="c"> 100°C<br>
             </p>
             <p><strong>9. What gas do we breath in?</strong><br>
-                <input type="radio" name="q1" value="a"> oxygen<br>
-                <input type="radio" name="q1" value="b"> carbon dioxide<br>
-                <input type="radio" name="q1" value="c"> hydrogen<br>
+                <input type="radio" name="q9" value="a"> oxygen<br>
+                <input type="radio" name="q9" value="b"> carbon dioxide<br>
+                <input type="radio" name="q9" value="c"> hydrogen<br>
             </p>
             <p><strong>10. What is the sun?</strong><br>
-                <input type="radio" name="q1" value="a"> a star<br>
-                <input type="radio" name="q1" value="b"> a planet<br>
-                <input type="radio" name="q1" value="c"> a moon<br>
+                <input type="radio" name="q10" value="a"> a star<br>
+                <input type="radio" name="q10" value="b"> a planet<br>
+                <input type="radio" name="q10" value="c"> a moon<br>
             </p>
-            <button type="submit-button">Submit</button>
+            <button type="submit-button" style="background-color: #008000; color: #fff;">Submit</button>
         </form>
         <p id="result" style="font-weight: bold; margin-top: 20px;"></p>
     </div>
     <footer>You are doing so great! Keep practicing, beautiful young child!</footer>
+        <script>
+        document.getElementById('quizForm').onsubmit = function(e) {
+            e.preventDefault();
+            let score = 0;
+            const answers = {
+                q1: 'b',
+                q2: 'a',
+                q3: 'b',
+                q4: 'a',
+                q5: 'b',
+                q6: 'd',
+                q7: 'a',
+                q8: 'c',
+                q9: 'a',
+                q10: 'a'
+            };
+            for (let i = 1; i <= 10; i++) {
+                const q = document.querySelector('input[name="q'+i+'"]:checked');
+                if (q && q.value === answers['q'+i]) score++;
+            };
+            document.getElementById('result').innerText = `You scored ${score} out of 10!`;
+        };
+    </script>
 </body>
 </html>
